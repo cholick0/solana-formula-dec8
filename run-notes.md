@@ -15,3 +15,12 @@
 
 ## Status
 BUILD ONLY — not bundled/checked/submitted. Parent handles bundle/check/submit. No entry number claimed.
+
+## GitHub publish (2026-12-08)
+- Repo: cholick0/solana-formula-dec8 (https://github.com/cholick0/solana-formula-dec8), public, main
+- Created after GitHub secondary rate limit ("You have created too many repositories, too quickly") cleared: attempts 08:35:43Z and 08:40:46Z failed, attempt 3 at 08:45:48Z succeeded (300s backoff)
+- Homepage: https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f; topics: makefun, ai-agents, bounties, growth
+- Description: make.fun bounty entry: The Daily Solana Research Formula — AI workflow for daily Solana market research and 2-signal alerting
+- README badges already named cholick0/solana-formula-dec8 (no fix needed); LICENSE SPDX MIT line 1 verified
+- Pushed HEAD 4bc160fa5b4e20d388297bd94b4c76f193722d29 == origin/main before this notes commit
+- BUILD ONLY — no bundle/check/submit performed here; parent handles bundle/check/submit. No entry number claimed.
